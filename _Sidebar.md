@@ -1,2 +1,2 @@
 [Home]
-* [Albums Page]
+* [Album-Lyrics]
