@@ -1,2 +1,2 @@
 [[Style Guide|Home]]
-* [[Lyric Pages|Album-Lyrics]]
+* [[Lyric Pages|Lyric-Pages]]
