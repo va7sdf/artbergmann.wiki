@@ -21,3 +21,8 @@ music: [bergmann/first last/...] - OR - [first last/first last/...]
 * ```title```: Title of the song.  All lowercase and with any punctuation as it appears on the jacket.
 * ```lyrics```: Listing of lyric writers.  Don't populate if Bergmann wrote the lyrics solely as various scripts will substitute an empty value with 'bergmann'.  Always list Bergmann first without first name, followed by additional writers alphabetically with each name separated by a forward slash.  If Bergmann was not involved in writing the lyrics, list the writers alphabetically with each name separated by a forward slash.  All lowercase and with any punctuation as it appears on the jacket.
 * ```music```: See lyrics for instructions.
+Note: The values in the various front matter variables will be used in various views to display additional information about the song where necessary.
+
+Only the lyrics of the song should be written in the post content area (beneath the ```---```) using Markdown.  Each line should be terminated by two blank spaces followed by the carriage return.  The lyrics should resemble how they appear on the jacket cover as closely as possible - punctuation, capitalization, formatting, etc...  Leave spelling mistakes and do not worry about denoting any mistakes with (sic).
+
+
