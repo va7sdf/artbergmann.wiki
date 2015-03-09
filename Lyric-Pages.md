@@ -12,6 +12,7 @@ other_albums: [album 1, album 2, ...]
 title: <song title>
 lyrics: [writer 1, writer 2, ...]
 music: [composer 1, composer 2, ...]
+---
 ```
 
-track: n no leading zero
+* ```track: <n>``` no leading zero
