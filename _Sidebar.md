@@ -1,2 +1,2 @@
 [Home]
-* [Lyric Pages|Album-Lyrics]
+* [[Lyric Pages|Album-Lyrics]]
