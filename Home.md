@@ -1,1 +1,1 @@
-Welcome to the artbergmann wiki!
+Welcome to the Art Bergmann Fan site style guide wiki!
