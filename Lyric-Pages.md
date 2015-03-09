@@ -1,7 +1,7 @@
 ## Lyric Pages ##
 Each song has its own page with lyrics.
 
-These pages are located in the folder: ```/albums/<artist>/<album>/_posts```
+These pages are located in the folder: ```/albums/<artist>/<album>/_posts/```
 
 The front matter for the each page is:
 ```
