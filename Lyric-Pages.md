@@ -9,10 +9,14 @@ The front matter for the each page is:
 track: <n>
 album: <album>
 other_albums: [album 1, album 2, ...]
-title: <song title>
-lyrics: [writer 1, writer 2, ...]
-music: [composer 1, composer 2, ...]
+title: <title>
+lyrics: [bergmann/first last/...] || [first last/first last/...]
+music: [bergmann/first last/...] || [first last/first last/...]
 ---
 ```
 
-* ```track: <n>``` no leading zero
+* ```track: <n>```: Track number with no leading zeros.
+* ```album: <album>```: Name of album in which this version of the song lyrics appear.
+* ```other_albums:  [album 1, album 2, ...]```: Optional listing of other albums in which this song appears (regardless any changes in lyrics between the versions).
+* ```title: <title>```: Title of the song - all lowercase and with punctuation as it appears on the jacket.
+*```lyrics: [bergmann/first last/...]```: Listing of lyric writers.  Don't populate if Bergmann wrote the lyrics solely as various scripts will substitute an empty value with 'bergmann'.  Always list Bergmann first without first name, followed by additional writers alphabetically with each name separated by a forward slash.  If Bergmann was not involved in writing the lyrics, list the writers alphabetically with each name separated by a forward slash.
