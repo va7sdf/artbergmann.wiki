@@ -3,6 +3,13 @@ Each song has its own page with lyrics.
 
 These pages are located in the folder: ```/albums/<artist>/<album>/_posts/```
 
+The filename is formatted ```YYYY-01-01-nn-title-slug.markdown```; where:
+
+* ```YYYY-01-01```: is the year the album was released. \* There are a few exceptions to this rule; regardless the actual release date, the month and day should be ```01```.
+* ```nn```: is the track number; padded with a zero for tracks 1-9.
+* ```title```: the title of the album with all spaces and non alphanumeric characters converted to hyphens to form the slug.
+* ```.markdown```: markdown extension used by the site.
+
 The front matter for the each page is:
 ```
 ---
