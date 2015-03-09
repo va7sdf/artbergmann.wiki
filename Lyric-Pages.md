@@ -30,6 +30,6 @@ music: [bergmann/first last/...] - OR - [first last/first last/...]
 * ```music```: See lyrics for instructions.
 Note: The values in the various front matter variables will be used in various views to display additional information about the song where necessary.
 
-Only the lyrics of the song should be written below the front matter in the post content area (beneath the second ```---```) using Markdown.  Each line should be terminated by two blank spaces followed by the carriage return.  The lyrics should resemble how they appear on the jacket cover as closely as possible - punctuation, capitalization, formatting, etc...  Leave spelling mistakes and do not worry about denoting any mistakes with (sic).
+Only the lyrics of the song should be written below the front matter in the post content area (beneath the second ```---```) using Markdown only.  Each line should be terminated by two blank spaces followed by the carriage return.  The lyrics should resemble how they appear on the jacket cover as closely as possible - punctuation, capitalization, formatting, etc...  Leave spelling mistakes and do not worry about denoting any mistakes with (sic).
 
 If transcribing the lyrics and the word is or words are illegible, put in parenthesis ```(???)``` behind the word or, if multiple words, at the end of the line.
