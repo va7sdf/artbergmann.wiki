@@ -34,3 +34,7 @@ article_date: [FREE FORM]
 * ```article_date```: [Optional] Free form date to override the date that Jekyll derives from the filename.  (The default date display is ```February 8, 1953```)
 
 [Note: The carriage-return should follow the colon if any of the front matter variables do not have a value.  Basically, no spaces after the colon.]
+
+Only the copy of the article should be written below the front matter in the post content area (immediately beneath the second ---) using Markdown only. Each line should be terminated by two blank spaces followed by the carriage return. The article should resemble how it appears in the publication as closely as possible - punctuation, capitalization, formatting, etc... Leave spelling mistakes and do not worry about denoting any mistakes with (sic). No empty lines should follow the last line of text.
+
+If transcribing the article and the word is or words are illegible, put in parenthesis (???) behind the word or, if multiple words, at the end of the line.
