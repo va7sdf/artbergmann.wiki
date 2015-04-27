@@ -5,10 +5,10 @@ These pages are located in the folder: ```/albums/<artist>/<album>/_posts/```
 
 The filename for the page is formatted ```YYYY-01-01-nn-title-slug.markdown```; where:
 
-* ```YYYY-01-01```: the filename starts with the full year of release and *01* for both the month and day; regardless the actual month and year of release.  \* The exceptions are albums that were recorded and then released out of chronological order with other albums.  These should use the date of recording.
+* ```YYYY-01-01```: the full year of release and *01* for both the month and day; regardless the actual month and year of release.  \* The exceptions are albums that were recorded and then released out of chronological order with other albums.  These should use the date of recording.
 * ```nn```: is the track number; padded with a zero for tracks 1-9.
-* ```title```: the title of the album with all spaces and non alphanumeric characters converted to hyphens to form the slug.
-* ```.markdown```: markdown extension used by the site.
+* ```title-slug```: the title of the album with all spaces and non-alphanumeric characters converted to hyphens (-) to form the slug.
+* ```.markdown```: the markdown extension used by the site.
 
 The front matter for the each page is:
 ```
