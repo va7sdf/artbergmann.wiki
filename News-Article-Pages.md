@@ -3,6 +3,7 @@ Each news article has its own page.
 These pages are located in the folder: ```/news/yyyy-yyyy/_posts/```
 
 * ```yyyy-yyyy``` in the path is one of the following ranges:
+    * undated
     * pre-1980
     * 1980-1984
     * 1985-1989
