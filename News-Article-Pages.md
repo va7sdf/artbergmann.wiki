@@ -2,7 +2,7 @@ Each news article has its own page.
 
 These pages are located in the folder: ```/news/yyyy-yyyy/_posts/```
 
-* ```yyyy-yyyy``` is one of the following ranges:
+* ```yyyy-yyyy``` in the path is one of the following ranges:
     * pre-1980
     * 1980-1984
     * 1985-1989
@@ -12,3 +12,8 @@ These pages are located in the folder: ```/news/yyyy-yyyy/_posts/```
     * 2005-2009
     * 2010-2014
     * 2015-2019
+
+The filename for the page is formatted ```YYYY-MM-DD-title-slug.markdown```; where
+* ```YYYY-MM-DD```: the full year, month, and day of publication.  If the month and/or day are unknown, substitute those values with 01.  (See the front matter description below for articles without full dates.)
+* ```title-slug```: the title of the article with all spaces and non-alphanumeric characters converted to hyphens (-) to form the slug.
+* ```.markdown```: the markdown extension used by the site.
