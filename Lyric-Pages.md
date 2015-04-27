@@ -10,7 +10,7 @@ The filename for the page is formatted ```YYYY-01-01-nn-title-slug.markdown```; 
 * ```title-slug```: the title of the album with all spaces and non-alphanumeric characters converted to hyphens (-) to form the slug.
 * ```.markdown```: the markdown extension used by the site.
 
-The front matter for the each page is:
+The front matter for each page is:
 ```
 ---
 track: <n>
