@@ -29,6 +29,7 @@ music: [bergmann/first last/...] - OR - [first last/first last/...]
 * ```lyrics```: [Optional] Listing of lyric writers.  Don't populate if Bergmann wrote the lyrics solely as various scripts will substitute an empty value with 'bergmann'.  Always list Bergmann first without first name, followed by additional writers alphabetically with each name separated by a forward slash.  If Bergmann was not involved in writing the lyrics, list the writers alphabetically with each name separated by a forward slash.  All lowercase and with any punctuation as it appears on the jacket.
 * ```music```: [Optional] Listing of music writers. (See lyrics for instructions.)
 Note: The values in the various front matter variables will be used in various views to display additional information about the song where necessary.
+
 [Note: The carriage-return should follow the colon if any of the front matter variables do not have a value.  Basically, no spaces after the colon.]
 
 Only the lyrics of the song should be written below the front matter in the post content area (beneath the second ```---```) using Markdown only.  Each line should be terminated by two blank spaces followed by the carriage return.  The lyrics should resemble how they appear on the jacket cover as closely as possible - punctuation, capitalization, formatting, etc...  Leave spelling mistakes and do not worry about denoting any mistakes with (sic).
