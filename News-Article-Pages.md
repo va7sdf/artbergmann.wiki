@@ -30,4 +30,4 @@ article_date: [FREE FORM]
 
 * ```title```: title of the article.  All lowercase and with any punctuation as it appears in the original article.
 * ```article_publication```: the publication in which the article appears.
-* ```article_date```: [Optional] free form date to override the date that appears in the filename.  (The default date display is ```February 8, 1953```)
+* ```article_date```: [Optional] free form date to override the date that Jekyll derives from the filename.  (The default date display is ```February 8, 1953```)
