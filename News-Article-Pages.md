@@ -35,7 +35,7 @@ article_date: <mmmm d, yyyy>|FREE FORM
 * ```article_publication```: Publication in which the article appears.  All lowercase and with any punctuation as it appears in the original article.
 * ```article_date```: If the month, day, and year is known, then use the format ```mmmm d, yyyy``` in lowercase (ie: ```february 8, 1953```).  Otherwise use a free form date that's all lowercase and with any punctuation as it appears in the original article.  Omit the day (ie: Tuesday) from the date.
 
-[Note: The carriage-return should follow the colon if any of the front matter variables do not have a value.  Basically, no spaces after the colon.]
+[Note: Use 'unknown' for any value that is missing.]
 
 Only the copy of the article should be written below the front matter in the post content area (immediately beneath the second ---) using Markdown only. Each line should be terminated by two blank spaces followed by the carriage return. The article should resemble how it appears in the publication as closely as possible - punctuation, capitalization, formatting, etc... Leave spelling mistakes and do not worry about denoting any mistakes with (sic). No empty lines should follow the last line of text.
 
