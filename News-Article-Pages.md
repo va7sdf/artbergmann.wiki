@@ -24,13 +24,14 @@ The front matter for each page is:
 ```
 ---
 title: <title>
+article_author: <first last>[, first last,...]
 article_publication: <publication>
 article_date: [FREE FORM]
 ---
 ```
 
 * ```title```: Title of the article.  All lowercase and with any punctuation as it appears in the original article.
-* ```article_author```: Author of the article.
+* ```article_author```: Author(s) of the article.  All lowercase and with any punctuation as it appears in the original article.
 * ```article_publication```: Publication in which the article appears.  All lowercase and with any punctuation as it appears in the original article.
 * ```article_date```: [Optional] Free form date to override the date that Jekyll derives from the filename.  (The default date display is ```February 8, 1953```)  All lowercase and with any punctuation as it appears in the original article.
 
