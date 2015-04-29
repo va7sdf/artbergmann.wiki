@@ -30,8 +30,8 @@ article_date: [FREE FORM]
 ```
 
 * ```title```: Title of the article.  All lowercase and with any punctuation as it appears in the original article.
-* ```article_publication```: Publication in which the article appears.
-* ```article_date```: [Optional] Free form date to override the date that Jekyll derives from the filename.  (The default date display is ```February 8, 1953```)
+* ```article_publication```: Publication in which the article appears.  All lowercase and with any punctuation as it appears in the original article.
+* ```article_date```: [Optional] Free form date to override the date that Jekyll derives from the filename.  (The default date display is ```February 8, 1953```)  All lowercase and with any punctuation as it appears in the original article.
 
 [Note: The carriage-return should follow the colon if any of the front matter variables do not have a value.  Basically, no spaces after the colon.]
 
