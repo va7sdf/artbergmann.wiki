@@ -15,7 +15,7 @@ These pages are located in the folder: ```/news/yyyy-yyyy/_posts/```
     * 2015-2019
 
 The filename for the page is formatted ```YYYY-MM-DD-title-slug.markdown```; where
-* ```YYYY-MM-DD```: Gull year, month, and day of publication.  If the month and/or day are unknown, substitute those values with 01.  (See the front matter description below for articles without full dates.)
+* ```YYYY-MM-DD```: Full year, month, and day of publication.  If the month and/or day are unknown, substitute those values with 01.  (See the front matter description below for articles without full dates.)
 * ```title-slug```: Title of the article with all spaces and non-alphanumeric characters converted to hyphens (-) to form the slug.
 * ```.markdown```: Markdown extension used by the site.
 
@@ -24,14 +24,14 @@ The front matter for each page is:
 ```
 ---
 title: <title>
-article_author: <first last>[, first last,...]
+article_author: <first last>[, first last,...] [(additional info)]
 article_publication: <publication>
 article_date: <mmmm d, yyyy>|FREE FORM
 ---
 ```
 
 * ```title```: Title of the article.  All lowercase and with any punctuation as it appears in the original article.
-* ```article_author```: Author(s) of the article.  All lowercase and with any punctuation as it appears in the original article.
+* ```article_author```: Author(s) of the article.  All lowercase and with any punctuation as it appears in the original article.  [Optional] Any additional info about the author(s).
 * ```article_publication```: Publication in which the article appears.  All lowercase and with any punctuation as it appears in the original article.
 * ```article_date```: If the month, day, and year is known, then use the format ```mmmm d, yyyy``` in lowercase (ie: ```february 8, 1953```).  Otherwise use a free form date that's all lowercase and with any punctuation as it appears in the original article.  Omit the day (ie: Tuesday) from the date.
 
