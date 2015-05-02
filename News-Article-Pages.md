@@ -30,7 +30,7 @@ article_date: <mmmm d, yyyy>|FREE FORM
 ---
 ```
 
-* ```title```: Title of the article.  All lowercase and with any punctuation as it appears in the original article.
+* ```"title"```: Title of the article; bounded by quotes to prevent special characters from being interpreted.  All lowercase and with any punctuation as it appears in the original article.
 * ```article_author```: Author(s) of the article.  All lowercase and with any punctuation as it appears in the original article.  [Optional] Any additional info about the author(s).
 * ```article_publication```: Publication in which the article appears.  All lowercase and with any punctuation as it appears in the original article.
 * ```article_date```: If the month, day, and year is known, then use the format ```mmmm d, yyyy``` in lowercase (ie: ```february 8, 1953```).  Otherwise use a free form date that's all lowercase and with any punctuation as it appears in the original article.  Omit the day (ie: Tuesday) from the date.
