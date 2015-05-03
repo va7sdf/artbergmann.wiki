@@ -1,5 +1,6 @@
 [[Style Guide|Home]]
-* [[Lyric Pages|Lyric-Pages]]
+* [[Album Pages|Album-Pages]]
+    * [[Lyric Pages|Lyric-Pages]]
 * [[News Article Pages|News-Article-Pages]]
 * [[Liquid|Liquid]]
 * [[Images|Images]]
