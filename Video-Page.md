@@ -19,8 +19,12 @@ youtube-videos:
 ---
 ```
 * ```name```: Name of the section; bounded by quotes to prevent special characters from being interpreted.  Escape nested double-quotes with the backslash (```\```).  For example: ```"Nested \"quote\" in title"```
-* ```youtube-videos:```: Indicates the start of the array of hashes; do not alter this line.
-* ```  - title: "Title of First Video"```: Two spaces followed by a hyphen, space, the word ```title```, colon, space, and then a titlecase title of the video, bounded by quotes to prevent special characters from being interpreted.  Escape nested double-quotes with the backslash (```\```).
+* ```youtube-videos```: Indicates the start of the array of hashes; do not alter this line.
+* ```title```: Title of the video, copied directly from YouTube, bounded by quotes to prevent special characters from being interpreted.  Escape nested double-quotes with the backslash (```\```).
+  * The keyword ```title``` must be one space after a hyphen, that's been indented two spaces.
+* ```id```: The unique YouTube video id.
+  * The keyword ```id``` must be indented four spaces; not indented with a tab.
+  * To get the YouTube id, click the 'Share' button, and then copy the URL.  Remove the text "```https://youtu.be/```".  The text after the last forward-slash is the id.
 ```
 name: "young canadians"
 youtube-videos:
