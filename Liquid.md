@@ -4,4 +4,4 @@
 
 **Statements**
 
-```{{ statement }}```: Space before and after the entire statement.
+```{% statement %}```: Space before and after the entire statement.
