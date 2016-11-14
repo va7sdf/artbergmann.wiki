@@ -2,6 +2,7 @@
 * [[Album Pages|Album-Pages]]
     * [[Lyric Pages|Lyric-Pages]]
 * [[News Article Pages|News-Article-Pages]]
+* [[Video Page|Video-Page]]
 * [[Liquid|Liquid]]
 * [[Images|Images]]
 * [[Glossary|Glossary]]
