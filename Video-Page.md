@@ -5,7 +5,7 @@ The data files are located in the folder: ```/_videos```
 The filename for the data file is formatted ```nn-name-of-section.yaml```; where
 
 * ```nn```: Two digit number (leading zero for numbers less than ten), used to order the sections.
-* ```name-of-section```: Name of the section is either the name of the band or art-bergmann (for solo career).  Other future sections may include: interviews, misc, etc...
+* ```name-of-section```: Lower-case name of the section with all spaces and non-alphanumeric characters converted to hyphens.  The section name is either the name of the band or art-bergmann (for solo career).  Other future sections may include: interviews, misc, etc...
 * ```.yaml```: YAML extension used by site.
 
 The video data for the section is stored as front matter in respective data file:
