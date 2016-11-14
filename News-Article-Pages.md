@@ -1,4 +1,4 @@
-Each news article has its own page.
+Each news article is a separate post document and formatted using Markdown.
 
 These pages are located in the folder: ```/news/yyyy-yyyy/_posts/```
 
@@ -16,7 +16,7 @@ These pages are located in the folder: ```/news/yyyy-yyyy/_posts/```
 
 The filename for the page is formatted ```YYYY-MM-DD-title-slug.markdown```; where
 * ```YYYY-MM-DD```: Full year, month, and day of publication.  If the month and/or day are unknown, substitute those values with 01.  (See the front matter description below for articles without full dates.)
-* ```title-slug```: Title of the article with all spaces and non-alphanumeric characters converted to hyphens (-) to form the slug.
+* ```title-slug```: Lowercase title of the article with all spaces and non-alphanumeric characters converted to hyphens (-) to form the slug.
 * ```.markdown```: Markdown extension used by the site.
 
 The front matter for each page is:
@@ -41,4 +41,4 @@ Only the copy of the article should be written below the front matter in the pos
 
 If transcribing the article and the word is or words are illegible, put in parenthesis (???) behind the word or, if multiple words, at the end of the line.
 
-1. The Vancouver Sun often includes some soft of segue to an article if its by a contributing writer.  Use italics (_) for these lines
+1. The Vancouver Sun often includes some sort of segue to an article if its by a contributing writer.  Use italics (_) for these lines
