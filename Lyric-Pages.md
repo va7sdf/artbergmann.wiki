@@ -7,7 +7,7 @@ The filename for the page is formatted ```YYYY-01-01-nn-title-slug.markdown```; 
 
 * ```YYYY-01-01```: Full year of release and *01* for both the month and day; regardless the actual month and year of release.  \* The exceptions are albums that were recorded and then released out of chronological order with other albums.  These should use the date of recording.
 * ```nn```: Track number; padded with a zero for tracks 1-9.
-* ```title-slug```: Title of the album with all spaces and non-alphanumeric characters converted to hyphens (-) to form the slug.
+* ```title-slug```: Title of the song with all spaces and non-alphanumeric characters converted to hyphens (-) to form the slug.
 * ```.markdown```: Markdown extension used by the site.
 
 The front matter for each page is:
