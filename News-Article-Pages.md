@@ -36,7 +36,7 @@ publication: <publication>
 * ```intro```: [OPTIONAL] Introduction of the contributing writer - preserving punctuation, capitalization, formatting, etc...
 * ```author```: First and last name of each author of the article, separated by commas if more than one; all lowercase and with any punctuation as it appears in the original article.
 * ```publication```: Publication in which the article appears. All lowercase and with any punctuation as it appears in the original article.
-* Omit the <> and [] characters. These denote <required> text and [optional] text.
+* Omit the <> and [] characters. These denote \<required\> text and [optional] text.
 * Use 'unknown' for any required value that is missing.
 
 Only the copy of the article should be written below the front matter in the post content area (immediately beneath the second ---) using Kramdown Markdown only, where possible.  Use the ```<!--more-->``` separator to denote the end of the preview text. The separator should appear at the beginning of a newline with no blank line above or below.
